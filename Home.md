@@ -1,4 +1,4 @@
-# R Resources
+# R Resources Introduction
 
 Welcome to the R-Resources wiki!
 
